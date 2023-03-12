@@ -1,5 +1,5 @@
-#### [TicTacToe.API](index.md 'index')
-### [TicTacToe.API.Controllers](TicTacToe.API.Controllers.md 'TicTacToe.API.Controllers')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
+### [TicTacToe.API.Controllers](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API.Controllers)
 
 ## GameController Class
 
