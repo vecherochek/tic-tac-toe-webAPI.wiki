@@ -1,4 +1,4 @@
-#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API/wiki)
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
 
 ## TicTacToe.API.Requests Namespace
 
