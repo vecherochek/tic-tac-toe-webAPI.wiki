@@ -1,4 +1,4 @@
-#### [TicTacToe.API](index.md 'index')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
 ### [TicTacToe.API.BLL.Enums](TicTacToe.API.BLL.Enums.md 'TicTacToe.API.BLL.Enums')
 
 ## FigureType Enum
