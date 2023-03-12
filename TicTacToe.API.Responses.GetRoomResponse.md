@@ -1,5 +1,5 @@
-#### [TicTacToe.API](index.md 'index')
-### [TicTacToe.API.Responses](TicTacToe.API.Responses.md 'TicTacToe.API.Responses')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
+### [TicTacToe.API.Responses](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API.Responses)
 
 ## GetRoomResponse Class
 
