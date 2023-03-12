@@ -1,5 +1,5 @@
-#### [TicTacToe.API](index.md 'index')
-### [TicTacToe.API.BLL.Models](TicTacToe.API.BLL.Models.md 'TicTacToe.API.BLL.Models')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
+### [TicTacToe.API.BLL.Models](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API.BLL.Models)
 
 ## PlayerScore Class
 
