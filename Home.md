@@ -1,4 +1,4 @@
-#### [TicTacToe.API(https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)]
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
 
 ## TicTacToe.API Assembly
 
