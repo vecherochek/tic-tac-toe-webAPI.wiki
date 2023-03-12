@@ -4,4 +4,4 @@
 
 | Enums | |
 | :--- | :--- |
-| [FigureType](TicTacToe.API.BLL.Enums.FigureType.md 'TicTacToe.API.BLL.Enums.FigureType') | Enum для хранения типа фигуры на поле |
+| [FigureType](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API.BLL.Enums.FigureType) | Enum для хранения типа фигуры на поле |
