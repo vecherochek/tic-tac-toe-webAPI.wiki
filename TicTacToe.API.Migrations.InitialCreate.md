@@ -1,4 +1,4 @@
-#### [TicTacToe.API](index.md 'index')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
 ### [TicTacToe.API.Migrations](TicTacToe.API.Migrations.md 'TicTacToe.API.Migrations')
 
 ## InitialCreate Class
