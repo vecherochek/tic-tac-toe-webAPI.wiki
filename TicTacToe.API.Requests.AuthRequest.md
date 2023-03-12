@@ -1,5 +1,5 @@
-#### [TicTacToe.API](index.md 'index')
-### [TicTacToe.API.Requests](TicTacToe.API.Requests.md 'TicTacToe.API.Requests')
+#### [TicTacToe.API](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki)
+### [TicTacToe.API.Requests](https://github.com/vecherochek/tic-tac-toe-webAPI/wiki/TicTacToe.API.Requests)
 
 ## AuthRequest Class
 
